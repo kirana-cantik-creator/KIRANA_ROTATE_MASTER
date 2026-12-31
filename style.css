@@ -12,4 +12,5 @@ button:active{transform:translateY(3px)}button:disabled{opacity:.4}
 .row{display:flex;gap:6px;align-items:center;justify-content:space-between}.row button{flex:1}
 canvas{flex:1;min-height:0;width:100%;touch-action:none}
 .box{background:#2b1260;border:3px solid #ffd54a;border-radius:20px;padding:16px;width:min(100%,360px);display:flex;flex-direction:column;gap:8px;text-align:center}
-textarea{height:80px;width:100%}
+textarea{height:80px;width:100%}textarea,input{user-select:text;width:100%;border-radius:10px}
+#links{display:grid;grid-template-columns:1fr 1fr;gap:4px;font-size:15px}#links span{background:#0004;border-radius:8px;padding:3px}#greet{background:#fff;color:#7a2ab8;border-radius:14px;padding:6px;font-size:17px}#log{flex:2!important;font-size:13px;min-height:34px;padding:4px;flex:none}#tip{font-size:13px}.list{max-height:50vh;overflow:auto}.pick{flex:1;background:#fff;color:#3a1060;border-radius:16px;padding:8px;font-size:13px}p{flex:none}#app>*:not(canvas){flex-shrink:0}
